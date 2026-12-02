@@ -39,11 +39,10 @@ test_cases:
 - expected_values:
     NX_TP_FL_V2: 2.24138
     NX_TP_FR_V2: 2.24138
-    NX_TP_RL_V2: 2.25862
-    NX_TP_RR_V2: 2.06897
+    NX_TP_RR_V2: 2.08621
   response: |-
     7582A100D621005009F
-    7582A21009F00A00095
+    7582A21009F00000096
     7582A22000000000000
 - expected_values:
     NX_TP_FL_V2: 2.43103
