@@ -1,0 +1,14 @@
+command_id: 700.708.221062
+test_cases:
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 11.79828
+  response: 70805621062078D
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 24.98817
+  response: 708056210620FFE
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 28.26581
+  response: '708056210621217'
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 51.02007
+  response: 7080562106220A7

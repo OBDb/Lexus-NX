@@ -1,0 +1,14 @@
+command_id: 700.708.221018
+test_cases:
+- expected_values:
+    NX_INJECTOR_PORT: 2.389
+  response: '708056210180955'
+- expected_values:
+    NX_INJECTOR_PORT: 2.562
+  response: 708056210180A02
+- expected_values:
+    NX_INJECTOR_PORT: 4.345
+  response: 7080562101810F9
+- expected_values:
+    NX_INJECTOR_PORT: 7.043
+  response: 708056210181B83
