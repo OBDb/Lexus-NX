@@ -1,0 +1,14 @@
+command_id: 700.708.22106A
+test_cases:
+- expected_values:
+    NX_FUEL_PUMP_DUTY_RATIO: 455.42683
+  response: 7080562106A1D2D
+- expected_values:
+    NX_FUEL_PUMP_DUTY_RATIO: 484.14634
+  response: 7080562106A1F04
+- expected_values:
+    NX_FUEL_PUMP_DUTY_RATIO: 624.26829
+  response: 7080562106A27FE
+- expected_values:
+    NX_FUEL_PUMP_DUTY_RATIO: 899.14634
+  response: 7080562106A399A

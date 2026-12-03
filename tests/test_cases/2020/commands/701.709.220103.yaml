@@ -1,0 +1,10 @@
+command_id: 701.709.220103
+test_cases:
+- expected_values:
+    NX_ODO_V5_RAW: 57193
+    NX_ODO_V5_UNIT: MI
+  response: 709076201030200DF69
+- expected_values:
+    NX_ODO_V5_RAW: 57236
+    NX_ODO_V5_UNIT: MI
+  response: 709076201030200DF94

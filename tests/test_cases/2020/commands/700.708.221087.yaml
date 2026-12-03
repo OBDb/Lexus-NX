@@ -1,0 +1,14 @@
+command_id: 700.708.221087
+test_cases:
+- expected_values:
+    NX_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 6.55181
+  response: 70805621087029F
+- expected_values:
+    NX_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 29.97624
+  response: 708056210870BFE
+- expected_values:
+    NX_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 29.99577
+  response: 708056210870C00
+- expected_values:
+    NX_INTAKE_VVT_CHANGE_ANGLE_BANK_1: 39.96507
+  response: 708056210870FFD

@@ -1,0 +1,22 @@
+command_id: 700.708.221041
+test_cases:
+- expected_values:
+    NX_ECT_IGN: 25.625
+    NX_ECT_INIT: 25.625
+  response: '708056210416969'
+- expected_values:
+    NX_ECT_IGN: 33.125
+    NX_ECT_INIT: 33.125
+  response: '708056210417575'
+- expected_values:
+    NX_ECT_IGN: 40.625
+    NX_ECT_INIT: 40.625
+  response: '708056210418181'
+- expected_values:
+    NX_ECT_IGN: 59.375
+    NX_ECT_INIT: 59.375
+  response: 708056210419F9F
+- expected_values:
+    NX_ECT_IGN: 76.875
+    NX_ECT_INIT: 76.875
+  response: 70805621041BBBB

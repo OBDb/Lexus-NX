@@ -1,0 +1,14 @@
+command_id: 700.708.221074
+test_cases:
+- expected_values:
+    NX_EOP: 135.85938
+  response: 7080562107406CB
+- expected_values:
+    NX_EOP: 239.0625
+  response: 708056210740BF4
+- expected_values:
+    NX_EOP: 280.54688
+  response: '708056210740E07'
+- expected_values:
+    NX_EOP: 602.1875
+  response: 708056210741E1C
