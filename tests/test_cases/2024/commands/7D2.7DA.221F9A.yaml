@@ -19,17 +19,17 @@ test_cases:
     7DA1009621F9A0E0040
     7DA2100001F00000000
 - expected_values:
-    NX_HVBAT_C: 64
+    NX_HVBAT_C: 65.6
+    NX_HVBAT_V: 317
+  response: |-
+    7DA1009621F9A0E004F
+    7DA2140029000000000
+- expected_values:
+    NX_HVBAT_C: -9.9
     NX_HVBAT_V: 326
   response: |-
     7DA1009621F9A0E0051
-    7DA2180028000000000
-- expected_values:
-    NX_HVBAT_C: -12.9
-    NX_HVBAT_V: 330
-  response: |-
-    7DA1009621F9A0E0052
-    7DA2180FF7F00000000
+    7DA2180FF9D00000000
 - expected_values:
     NX_HVBAT_C: -1.4
     NX_HVBAT_V: 331
@@ -43,8 +43,8 @@ test_cases:
     7DA1009621F9A0E0262
     7DA2100FD2800000000
 - expected_values:
-    NX_HVBAT_C: -0.5
-    NX_HVBAT_V: 331
+    NX_HVBAT_C: 0
+    NX_HVBAT_V: 329
   response: |-
     7DA1009621F9A0E0652
-    7DA21C0FFFB00000000
+    7DA2140000000000000
