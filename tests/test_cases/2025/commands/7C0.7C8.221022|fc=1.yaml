@@ -1,8 +1,8 @@
 command_id: 7C0.7C8.221022|fc=1
 test_cases:
 - expected_values:
-    NX_FLV: 16.87
-  response: 7C8056210220697
+    NX_FLV: 13.13
+  response: 7C8056210220521
 - expected_values:
     NX_FLV: 26.99
   response: 7C8056210220A8B
