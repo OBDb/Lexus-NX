@@ -29,11 +29,11 @@ test_cases:
     7582A212F2E00000000
 - expected_values:
     NX_TT_FL_V2: 8
-    NX_TT_FR_V2: 8
+    NX_TT_FR_V2: 7
     NX_TT_RL_V2: 8
     NX_TT_RR_V2: 7
   response: |-
-    7582A10086210043030
+    7582A1008621004302F
     7582A21302F00000000
 - expected_values:
     NX_TT_FL_V2: 25
