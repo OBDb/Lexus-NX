@@ -4,11 +4,11 @@ test_cases:
     NX_FLV: 11.38
   response: 7C8056210220472
 - expected_values:
+    NX_FLV: 25.59
+  response: 7C80562102209FF
+- expected_values:
     NX_FLV: 26.99
   response: 7C8056210220A8B
-- expected_values:
-    NX_FLV: 40.95
-  response: 7C8056210220FFF
 - expected_values:
     NX_FLV: 51.21
   response: 7C8056210221401
