@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     NX_EOP_CONTROL_VALVE: 99.94501
   response: 70805622848051E
+- expected_values:
+    NX_EOP_CONTROL_VALVE: 638.42736
+  response: 7080562284820B0
+- expected_values:
+    NX_EOP_CONTROL_VALVE: 653.15208
+  response: '708056228482171'
+- expected_values:
+    NX_EOP_CONTROL_VALVE: 677.41354
+  response: 7080562284822AF
+- expected_values:
+    NX_EOP_CONTROL_VALVE: 705.79487
+  response: '708056228482423'
+- expected_values:
+    NX_EOP_CONTROL_VALVE: 721.89288
+  response: 7080562284824F6

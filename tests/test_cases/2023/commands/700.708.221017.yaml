@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     NX_INJ_VOL: 0
   response: '708056210170000'
+- expected_values:
+    NX_INJ_VOL: 1.09281
+  response: 708056210170DA9
+- expected_values:
+    NX_INJ_VOL: 1.13062
+  response: '708056210170E22'
+- expected_values:
+    NX_INJ_VOL: 1.14375
+  response: 708056210170E4C
+- expected_values:
+    NX_INJ_VOL: 1.18719
+  response: 708056210170ED7
+- expected_values:
+    NX_INJ_VOL: 2.61156
+  response: 7080562101720A5

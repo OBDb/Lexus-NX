@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     NX_FLV: 20.42
   response: 7C80562102207FA
+- expected_values:
+    NX_FLV: 25.31
+  response: 7C80562102209E3
+- expected_values:
+    NX_FLV: 25.32
+  response: 7C80562102209E4
