@@ -1,5 +1,20 @@
 command_id: 7B3.7BB.221004
 test_cases:
 - expected_values:
+    NX_STEERING_ANGLE: 3
+  response: 7BB06621004000206
+- expected_values:
+    NX_STEERING_ANGLE: 3
+  response: 7BB06621004000207
+- expected_values:
+    NX_STEERING_ANGLE: 4.5
+  response: 7BB06621004000302
+- expected_values:
+    NX_STEERING_ANGLE: 4.5
+  response: 7BB06621004000303
+- expected_values:
+    NX_STEERING_ANGLE: 4.5
+  response: 7BB0662100400030B
+- expected_values:
     NX_STEERING_ANGLE: 36
   response: 7BB066210040018F9

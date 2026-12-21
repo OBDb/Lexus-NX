@@ -1,5 +1,20 @@
 command_id: 700.708.2210CD
 test_cases:
 - expected_values:
+    NX_LFPS: 523.05
+  response: 708056210CD946E
+- expected_values:
+    NX_LFPS: 526.95
+  response: 708056210CD9495
+- expected_values:
+    NX_LFPS: 528.65
+  response: 708056210CD94A6
+- expected_values:
+    NX_LFPS: 530.35
+  response: 708056210CD94B7
+- expected_values:
+    NX_LFPS: 540.35
+  response: 708056210CD951B
+- expected_values:
     NX_LFPS: 612.15
   response: 708056210CD97E9

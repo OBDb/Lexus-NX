@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 12.09735
   response: 7080562106207BE
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 29.33394
+  response: 7080562106212C6
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 29.35836
+  response: 7080562106212CA
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 29.40719
+  response: 7080562106212D2
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 29.65743
+  response: 7080562106212FB
+- expected_values:
+    NX_EXHAUST_VVT_OCV_CONTROL_DUTY: 46.76585
+  response: 708056210621DEE

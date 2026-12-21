@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     NX_EOP: 2.89062
   response: '708056210740025'
+- expected_values:
+    NX_EOP: 105.70312
+  response: '708056210740549'
+- expected_values:
+    NX_EOP: 110.23438
+  response: '708056210740583'
+- expected_values:
+    NX_EOP: 110.54688
+  response: '708056210740587'
+- expected_values:
+    NX_EOP: 130.07812
+  response: '708056210740681'
+- expected_values:
+    NX_EOP: 287.57812
+  response: '708056210740E61'

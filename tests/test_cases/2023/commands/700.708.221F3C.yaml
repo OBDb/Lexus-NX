@@ -1,5 +1,20 @@
 command_id: 700.708.221F3C
 test_cases:
 - expected_values:
+    NX_CAT_T_11: 126.7
+  response: 70805621F3C0683
+- expected_values:
+    NX_CAT_T_11: 162.1
+  response: 70805621F3C07E5
+- expected_values:
+    NX_CAT_T_11: 204.9
+  response: 70805621F3C0991
+- expected_values:
+    NX_CAT_T_11: 391.4
+  response: 70805621F3C10DA
+- expected_values:
+    NX_CAT_T_11: 404.9
+  response: 70805621F3C1161
+- expected_values:
     NX_CAT_T_11: 446.2
   response: 70805621F3C12FE

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     NX_INTAKE_VVT_TARGET_ANGLE_B1: 0
   response: 7080562106F0000
+- expected_values:
+    NX_INTAKE_VVT_TARGET_ANGLE_B1: 13.39655
+  response: 7080562106F055C
