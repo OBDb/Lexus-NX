@@ -2,7 +2,7 @@ command_id: 7D2.7DA.2215EE
 test_cases:
 - expected_values:
     NX_12V_V: 11.0193
-  response: 7DA056215EE23E2
+  response: 7DA056215EE232C
 - expected_values:
     NX_12V_V: 11.64826
   response: 7DA056215EE25FE
