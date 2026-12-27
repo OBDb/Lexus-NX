@@ -10,5 +10,8 @@ test_cases:
     NX_SHIFT: R
   response: 7DA056210610202
 - expected_values:
+    NX_SHIFT: N
+  response: 7DA056210610404
+- expected_values:
     NX_SHIFT: D
   response: 7DA056210610608
