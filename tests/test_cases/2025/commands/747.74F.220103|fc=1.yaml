@@ -9,10 +9,10 @@ test_cases:
     NX_ODO_UNIT: MI
   response: 74F0762010302000CE5
 - expected_values:
-    NX_ODO_RAW: 3325
+    NX_ODO_RAW: 7167
     NX_ODO_UNIT: MI
-  response: 74F0762010302000CFD
+  response: 74F0762010302001BFF
 - expected_values:
-    NX_ODO_RAW: 3329
+    NX_ODO_RAW: 7168
     NX_ODO_UNIT: MI
-  response: 74F0762010302000D01
+  response: 74F0762010302001C00

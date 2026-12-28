@@ -49,11 +49,11 @@ test_cases:
     7DA1009621F9A0E0053
     7DA2100FFF600000000
 - expected_values:
-    NX_HVBAT_C: -88.4
-    NX_HVBAT_V: 391
+    NX_HVBAT_C: -93.5
+    NX_HVBAT_V: 390
   response: |-
     7DA1009621F9A0E0061
-    7DA21C0FC8C00000000
+    7DA2180FC5900000000
 - expected_values:
     NX_HVBAT_C: 81.9
     NX_HVBAT_V: 320
